@@ -1,0 +1,16 @@
+:root {
+  --primary-blue: #1a73e8;
+  --deep-navy: #0d2b55;
+  --surface-white: #f8fafc;
+  --card-white: #ffffff;
+  --agri-green: #2e7d32;
+  --threat-amber: #f59e0b;
+  --threat-red: #dc2626;
+  --spray-cyan: #06b6d4;
+  --text-primary: #1c1c1e;
+  --text-secondary: #6b7280;
+  --border: #e5e7eb;
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --radius-card: 12px;
+  --radius-button: 8px;
+}
